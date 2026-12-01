@@ -1,0 +1,516 @@
+Date,Latitude,Longitude,Country,Type
+1992-05-02,46.04,7.39,Switzerland,Real Flood
+2008-11-10,36.99976295596453,5.947798892701487,Algérie ⵍⵣⵣⴰⵢⴻⵔ الجزائر,Fake Flood (Random Location)
+2014-12-29,43.3133868,-5.94192,Spain,Real Flood
+2006-12-09,39.51170259436615,-6.89542645641322,España,Fake Flood (Random Location)
+2021-06-13,43.9958,7.1,Italy,Real Flood
+2003-11-16,49.5,20.93,Slovakia,Real Flood
+2008-11-05,53.18720745780962,14.908325970854396,Polska,Fake Flood (Random Location)
+1993-08-29,49.17589804189818,18.331712212103987,Slovensko,Fake Flood (Random Location)
+2022-05-29,39.103116299264634,-0.7848297421668455,España,Fake Flood (Random Location)
+2012-09-02,36.30948698773007,25.891206668442152,Ελλάς,Fake Flood (Random Location)
+2017-09-15,37.04958080368595,21.496591538176194,Ελλάς,Fake Flood (Random Location)
+2003-06-25,68.80984925787132,11.660942636627922,Generated,Fake Flood (Random Location)
+1995-12-01,60.66696965558626,-1.207657334672687,United Kingdom,Fake Flood (Random Location)
+2014-09-17,42.46,20.8,Montenegro,Fake Flood (Different Date)
+2018-05-26,46.13467640602229,15.739108163911773,Hrvatska,Fake Flood (Random Location)
+2020-12-26,44.65043329028508,20.669712935306254,Србија,Fake Flood (Random Location)
+2009-07-13,66.27343682281602,38.97801750386717,Россия,Fake Flood (Random Location)
+2019-01-08,66.58370883685909,0.11320154283732364,Generated,Fake Flood (Random Location)
+2012-03-29,68.99285623786908,9.976861546386925,Generated,Fake Flood (Random Location)
+2000-02-25,47.664429100238195,20.20348706375353,Magyarország,Fake Flood (Random Location)
+2005-08-07,66.57039565340015,15.889705761341332,Sverige,Fake Flood (Random Location)
+1989-04-08,50.57369908944,16.947190897656437,Polska,Fake Flood (Random Location)
+2022-05-14,49.86,16.09,Czechia,Real Flood
+2019-10-28,59.93821214919035,5.783074296511041,Norge,Fake Flood (Random Location)
+2006-03-04,49.5,20.93,Poland,Fake Flood (Different Date)
+1998-06-03,67.41172748038255,33.6817124314908,Россия,Fake Flood (Random Location)
+1998-12-21,41.56374503328064,9.49799589445788,France,Fake Flood (Random Location)
+2010-06-14,47.89732547638592,26.71480333659391,România,Fake Flood (Random Location)
+2022-03-26,56.08220553224828,18.963416399404863,Generated,Fake Flood (Random Location)
+2005-05-28,40.106,21.46,Greece,Real Flood
+2011-01-25,59.99449982557026,21.07078493926331,Suomi / Finland,Fake Flood (Random Location)
+2005-08-31,51.37430873740938,-2.817622260786714,United Kingdom,Fake Flood (Random Location)
+2001-04-09,45.151,27.562,Romania,Fake Flood (Different Date)
+1988-03-15,46.89995818762431,14.592607054676662,Österreich,Fake Flood (Random Location)
+1997-10-14,64.9177043662429,37.17394090040596,Россия,Fake Flood (Random Location)
+2016-10-25,40.47549330734966,18.763010564002826,Generated,Fake Flood (Random Location)
+1985-04-01,49.1358,12.11,Germany,Real Flood
+2011-01-11,48.659564140606136,-3.6378200192705625,France,Fake Flood (Random Location)
+1997-06-20,44.0617,24.49,Romania,Real Flood
+2011-07-06,40.823236992978124,37.079017129320114,Türkiye,Fake Flood (Random Location)
+2011-08-22,43.466488406979124,2.8926886740807713,France,Fake Flood (Random Location)
+2022-10-24,50.85,4.35,Belgium,Real Flood
+1989-03-08,65.58258978732914,4.662174278875023,Generated,Fake Flood (Random Location)
+2008-08-10,46.76,25.6,Romania,Real Flood
+2002-02-27,40.3,9.01,Italy,Real Flood
+2019-02-24,39.591,2.936,Spain,Fake Flood (Different Date)
+2017-02-22,47.8,25.95,Romania,Real Flood
+2003-03-23,43.9958,7.1,France,Real Flood
+1993-10-12,42.75583447328279,15.003126663862556,Generated,Fake Flood (Random Location)
+1994-10-13,39.8204530532888,-7.241726980116433,Portugal,Fake Flood (Random Location)
+2018-11-04,66.41022066462268,-0.7513512996633569,Generated,Fake Flood (Random Location)
+1985-09-17,35.46112230900018,-7.673098276909476,Generated,Fake Flood (Random Location)
+2013-03-08,39.89,-4.22,Spain,Real Flood
+1999-06-06,49.14034268586428,30.130527214107197,Україна,Fake Flood (Random Location)
+1986-04-04,43.1605,12.41,Italy,Real Flood
+1997-02-25,62.67003901802816,-6.011794543180434,Generated,Fake Flood (Random Location)
+2017-03-03,38.045094985341585,-0.8661449936510763,España,Fake Flood (Random Location)
+1980-11-15,41.72688091870101,17.07700360698853,Generated,Fake Flood (Random Location)
+1989-11-13,50.78,40.0,Russian Federation,Real Flood
+1983-10-06,54.25923420225442,32.00398091286141,Россия,Fake Flood (Random Location)
+2002-10-21,58.720211511299944,0.02516366377013135,Generated,Fake Flood (Random Location)
+1983-08-29,59.41868386549643,38.48843003389997,Россия,Fake Flood (Random Location)
+2008-02-26,69.31414720531451,6.582308356408028,Generated,Fake Flood (Random Location)
+2015-04-11,59.28647821660352,15.913433035700034,Sverige,Fake Flood (Random Location)
+2018-06-13,61.74348070822639,8.38694555442845,Norge,Fake Flood (Random Location)
+1999-11-01,39.8677,21.01,Greece,Real Flood
+1987-10-17,47.79621771331071,7.142548859065858,France,Fake Flood (Random Location)
+2009-02-18,64.61502985712269,-9.931284843553387,Generated,Fake Flood (Random Location)
+1983-01-22,44.2686396,39.1884737,Russian Federation,Real Flood
+1992-03-08,42.46,20.8,Montenegro,Real Flood
+2003-12-21,59.747955305679575,23.07019121415101,Suomi / Finland,Fake Flood (Random Location)
+2016-08-26,63.37528959812988,36.73668880470828,Россия,Fake Flood (Random Location)
+1986-06-02,48.11316706021398,9.348438533813848,Deutschland,Fake Flood (Random Location)
+1998-11-19,44.3289,39.25,Russian Federation,Fake Flood (Different Date)
+2017-06-22,48.444999067460785,23.82035925405254,Україна,Fake Flood (Random Location)
+2012-09-26,36.87399330034737,-7.55313945177927,Generated,Fake Flood (Random Location)
+2008-01-10,61.074976126224584,-3.5787852893626537,Generated,Fake Flood (Random Location)
+2012-06-06,57.80993388510364,8.56947559206758,Generated,Fake Flood (Random Location)
+2022-06-27,53.26,-1.8,United Kingdom of Great Britain and Northern Ireland,Real Flood
+2009-06-01,61.028344074115665,-4.776992799095622,Generated,Fake Flood (Random Location)
+1997-04-04,64.40641358024405,34.40988651139277,Россия,Fake Flood (Random Location)
+2022-11-16,44.89549181612148,21.680033212433045,România,Fake Flood (Random Location)
+2021-12-27,69.84568735887896,34.787350413035895,Generated,Fake Flood (Random Location)
+2021-09-13,41.287,19.966,Albania,Real Flood
+1984-08-26,65.82653850568539,-0.3665617222613413,Generated,Fake Flood (Random Location)
+1989-04-14,41.83,13.16,Italy,Fake Flood (Different Date)
+1995-05-24,38.56387613745483,-2.8556573411433774,España,Fake Flood (Random Location)
+1982-01-09,56.57959063190322,10.84829250858904,Danmark,Fake Flood (Random Location)
+1990-08-07,68.93019259301323,15.294757309174521,Norge,Fake Flood (Random Location)
+1994-02-03,56.35155222135917,5.938183028018438,Generated,Fake Flood (Random Location)
+2016-06-18,49.473738792177755,18.516859331372103,Česko,Fake Flood (Random Location)
+2017-01-22,46.82,27.97,Republic of Moldova,Fake Flood (Different Date)
+1992-10-29,44.414157991100595,14.398912009783647,Hrvatska,Fake Flood (Random Location)
+1992-05-16,56.40486116065804,36.53275064202095,Россия,Fake Flood (Random Location)
+1993-06-11,52.07,-2.1,United Kingdom of Great Britain and Northern Ireland,Real Flood
+1995-11-16,42.61461422899986,0.8753197433158473,España,Fake Flood (Random Location)
+1984-01-30,42.0408,21.58,North Macedonia,Fake Flood (Different Date)
+1993-08-30,43.75475122848408,35.533354692406576,Generated,Fake Flood (Random Location)
+1983-07-29,65.66931835499935,38.24915241359184,Россия,Fake Flood (Random Location)
+2013-01-27,51.20537484856028,25.381073993324947,Україна,Fake Flood (Random Location)
+2018-06-17,44.0617,24.49,Bulgaria,Real Flood
+1999-10-31,52.54572527467491,4.353847968791516,Nederland,Fake Flood (Random Location)
+2004-06-13,45.13,11.14,Italy,Real Flood
+1991-12-31,40.106,21.46,Greece,Fake Flood (Different Date)
+2023-08-31,52.029733270865236,10.531980332334328,Deutschland,Fake Flood (Random Location)
+1996-01-05,45.03746912697984,2.62666941746431,France,Fake Flood (Random Location)
+1982-02-14,48.1002463191643,14.034641943053469,Österreich,Fake Flood (Random Location)
+1997-02-17,40.595604746003474,4.585612352962457,Generated,Fake Flood (Random Location)
+1980-09-21,39.8677,21.01,Greece,Fake Flood (Different Date)
+2010-06-07,36.839599660047995,32.75317454720294,Türkiye,Fake Flood (Random Location)
+2012-01-12,44.0617,24.49,Serbia,Fake Flood (Different Date)
+2021-05-29,55.662547942624855,14.189637959525346,Sverige,Fake Flood (Random Location)
+2023-03-06,51.31047187168065,39.271502379373324,Россия,Fake Flood (Random Location)
+2002-03-28,46.417245803966,7.163386821536452,Schweiz/Suisse/Svizzera/Svizra,Fake Flood (Random Location)
+2023-01-12,58.911,40.0,Russian Federation,Real Flood
+2008-07-02,37.418,22.292,Greece,Real Flood
+2018-03-14,62.34,40.0,Russian Federation,Real Flood
+1993-12-15,56.4511978745538,14.860792124810228,Sverige,Fake Flood (Random Location)
+2008-01-20,47.615445592080725,1.841063232090221,France,Fake Flood (Random Location)
+1981-07-24,41.24008445132769,-4.356546045363837,España,Fake Flood (Random Location)
+2020-12-10,37.33607980321032,-1.6801910173960835,España,Fake Flood (Random Location)
+2019-03-21,55.786213972504356,2.161389183930993,Generated,Fake Flood (Random Location)
+1996-03-18,65.5674105463759,0.8073073132896553,Generated,Fake Flood (Random Location)
+2006-12-25,58.08002960278003,3.0708955659363415,Generated,Fake Flood (Random Location)
+1992-09-13,53.323289714296166,4.454117828003433,Generated,Fake Flood (Random Location)
+1981-06-16,53.102,-6.856,United Kingdom of Great Britain and Northern Ireland,Real Flood
+1986-10-14,54.563170660811295,0.5761449371160552,Generated,Fake Flood (Random Location)
+1981-08-05,53.6407739980971,-6.576047027473916,Éire / Ireland,Fake Flood (Random Location)
+1980-01-21,51.57034571800929,27.51313551545738,Україна,Fake Flood (Random Location)
+1991-11-10,42.71809623915785,7.524607129646206,Generated,Fake Flood (Random Location)
+2012-12-08,40.581192460333725,15.271916855595471,Italia,Fake Flood (Random Location)
+1998-02-08,55.156599154719274,10.488180319577452,Danmark,Fake Flood (Random Location)
+2009-01-16,68.31114918700911,-2.5776195624143146,Generated,Fake Flood (Random Location)
+2018-01-14,66.15120961326801,24.315801277271113,Suomi / Finland,Fake Flood (Random Location)
+2006-03-21,67.33774910633957,4.502782690411792,Generated,Fake Flood (Random Location)
+2011-11-07,35.601816879705424,25.059952934029646,Ελλάς,Fake Flood (Random Location)
+2014-11-30,60.85892448016901,0.4377739052831604,Generated,Fake Flood (Random Location)
+2005-10-15,41.7867546863182,19.354155098013152,Shqipëria,Fake Flood (Random Location)
+1983-03-27,37.08048490388478,10.138583586551395,تونس,Fake Flood (Random Location)
+2009-09-30,43.43910777932956,-4.175047654140509,España,Fake Flood (Random Location)
+2015-12-25,46.03444042792365,28.381129148744243,Moldova,Fake Flood (Random Location)
+2024-02-03,44.2686396,39.1884737,Russian Federation,Fake Flood (Different Date)
+2023-08-19,63.41991690178118,-0.9038947249351974,Generated,Fake Flood (Random Location)
+2019-07-19,35.0,-10.0,Portugal,Real Flood
+1985-03-21,56.83158214159301,2.104132743896928,Generated,Fake Flood (Random Location)
+1992-10-02,42.52,24.5,Bulgaria,Real Flood
+1981-07-15,45.26,20.75,Serbia Montenegro,Fake Flood (Different Date)
+2011-08-22,56.159639819177485,0.7172185968769043,Generated,Fake Flood (Random Location)
+2018-11-16,54.33911349368976,7.273917032535518,Generated,Fake Flood (Random Location)
+1999-08-18,41.51701890880519,-8.64296656887846,Portugal,Fake Flood (Random Location)
+1997-11-23,46.82,27.97,Republic of Moldova,Real Flood
+2006-05-13,50.53063295825917,15.721495317683178,Česko,Fake Flood (Random Location)
+1980-12-24,59.39683074566588,-0.14667120136382117,Generated,Fake Flood (Random Location)
+2009-05-01,46.683156784882684,3.1270267561045824,France,Fake Flood (Random Location)
+2020-04-24,65.6187012795927,36.52080059372546,Россия,Fake Flood (Random Location)
+1996-10-11,41.83,13.16,Italy,Real Flood
+1991-03-31,65.37775463095952,11.079047260647211,Norge,Fake Flood (Random Location)
+1994-04-15,69.67707477384391,-9.672156642213144,Generated,Fake Flood (Random Location)
+1997-11-16,44.0617,24.49,Romania,Fake Flood (Different Date)
+2014-01-09,45.457,40.0,Italy,Fake Flood (Different Date)
+2021-06-24,49.5,20.93,Poland,Real Flood
+2001-10-01,67.64704370759176,-9.03732935171915,Generated,Fake Flood (Random Location)
+1995-07-28,62.16637308593971,10.962663134424421,Norge,Fake Flood (Random Location)
+1996-10-12,39.1143911259268,37.326503976115724,Türkiye,Fake Flood (Random Location)
+1988-07-02,47.62736078889375,12.535418474028862,Österreich,Fake Flood (Random Location)
+2001-02-07,64.19005895329929,13.869752455229975,Norge,Fake Flood (Random Location)
+2016-11-27,67.73345275591768,18.27138671280493,Sverige,Fake Flood (Random Location)
+2004-03-15,37.35953297335099,35.16353531631852,Türkiye,Fake Flood (Random Location)
+2021-04-06,44.18006915261425,32.454751253877845,Generated,Fake Flood (Random Location)
+2008-12-30,40.46820014037435,7.945136163967469,Generated,Fake Flood (Random Location)
+1986-05-14,62.34,40.0,Russian Federation,Fake Flood (Different Date)
+1997-08-30,41.67678864430921,39.87008570905825,Generated,Fake Flood (Random Location)
+2023-02-17,36.053819385994224,34.492078764283264,Generated,Fake Flood (Random Location)
+2002-05-06,42.827102880164595,-4.071347283063799,España,Fake Flood (Random Location)
+2012-09-14,45.624,26.653,Romania,Fake Flood (Different Date)
+2023-01-30,42.254,19.446,Albania,Real Flood
+1999-09-24,61.372474342806065,34.20498895978923,Россия,Fake Flood (Random Location)
+2014-10-17,63.16837346159563,14.93711750058533,Sverige,Fake Flood (Random Location)
+1991-08-18,55.40929206178462,30.248260125487924,Беларусь,Fake Flood (Random Location)
+2019-09-26,44.5,23.87,Ukraine,Fake Flood (Different Date)
+2014-12-25,59.12121335142085,20.59680843263608,Generated,Fake Flood (Random Location)
+1989-10-27,54.23748455291792,-8.01282562428672,Éire / Ireland,Fake Flood (Random Location)
+2022-08-25,53.88181577356613,8.834771999760711,Deutschland,Fake Flood (Random Location)
+2016-02-06,65.1531558360931,19.705922714133155,Sverige,Fake Flood (Random Location)
+2013-02-23,49.66594062916977,4.983986586584935,France,Fake Flood (Random Location)
+2013-03-02,55.48029882414758,25.587719073656203,Lietuva,Fake Flood (Random Location)
+1994-11-09,50.33979945077682,-9.379555516336742,Generated,Fake Flood (Random Location)
+1991-02-05,49.5,20.93,Slovakia,Fake Flood (Different Date)
+1984-06-06,44.065506329045384,28.240468816410896,România,Fake Flood (Random Location)
+1980-07-03,66.80131189420518,30.64403791447169,Россия,Fake Flood (Random Location)
+2007-11-05,40.95701005000241,17.22935189773062,Italia,Fake Flood (Random Location)
+1996-07-04,61.05270258398609,9.857496488785248,Norge,Fake Flood (Random Location)
+2002-03-25,38.14455940397106,33.2044350176771,Türkiye,Fake Flood (Random Location)
+1985-02-17,44.42413147210401,27.277349251858986,România,Fake Flood (Random Location)
+2009-04-18,43.5,18.18,Bosnia and Herzegovina,Real Flood
+1987-06-17,37.45228658693242,24.84961779800637,Ελλάς,Fake Flood (Random Location)
+2002-04-18,55.71405233017582,18.032221679726614,Generated,Fake Flood (Random Location)
+2011-12-23,61.71192724630004,14.418965052818315,Sverige,Fake Flood (Random Location)
+1992-06-11,39.591,2.936,Spain,Real Flood
+2002-10-17,69.5568049056985,39.39483986996808,Generated,Fake Flood (Random Location)
+2011-06-14,60.77500974020576,3.930290594663541,Generated,Fake Flood (Random Location)
+2012-05-19,50.0043,40.0,Russian Federation,Real Flood
+2023-07-03,67.72424811376482,29.661877214478295,Suomi / Finland,Fake Flood (Random Location)
+2024-01-17,49.162705609843364,34.11144296653877,Україна,Fake Flood (Random Location)
+2001-02-25,53.1175082,-7.3251863,Ireland,Fake Flood (Different Date)
+2011-06-27,52.51237445156784,-8.874907576404414,Éire / Ireland,Fake Flood (Random Location)
+1999-10-01,53.52558589133982,4.978243074460163,Nederland,Fake Flood (Random Location)
+1988-07-29,38.11,15.73,Italy,Fake Flood (Different Date)
+2012-01-24,54.24496853285686,-9.946488418248403,Éire / Ireland,Fake Flood (Random Location)
+2015-02-15,41.74,25.62,Greece,Fake Flood (Different Date)
+1991-01-10,59.14962173001146,-3.3622253266733093,United Kingdom,Fake Flood (Random Location)
+1989-01-01,42.555,24.26,Bulgaria,Fake Flood (Different Date)
+1989-11-21,53.19967982295685,17.868418954540324,Polska,Fake Flood (Random Location)
+2019-02-17,58.33,40.0,Russian Federation,Real Flood
+1985-01-29,40.15184586028248,-1.524162757101296,España,Fake Flood (Random Location)
+1998-04-30,55.28674671033707,-9.935216804414006,Generated,Fake Flood (Random Location)
+2001-05-04,47.63534223844195,-2.95790845533673,France,Fake Flood (Random Location)
+2018-01-15,40.76,23.65,Greece,Real Flood
+1990-03-06,45.151,27.562,Romania,Real Flood
+2014-01-22,50.13,18.03,Czechia,Real Flood
+2003-11-03,47.256,31.348,Ukraine,Real Flood
+1984-11-04,41.74,25.62,Bulgaria,Fake Flood (Different Date)
+1996-08-09,44.56350212144735,-2.4653080302176686,Generated,Fake Flood (Random Location)
+1985-11-13,42.939912921319596,23.42527349474141,България,Fake Flood (Random Location)
+2002-02-03,49.1358,12.11,Germany,Fake Flood (Different Date)
+2011-11-05,43.377,6.53,France,Real Flood
+2001-12-05,44.47,21.14,Serbia,Real Flood
+2014-02-18,53.45,-1.19,United Kingdom of Great Britain and Northern Ireland,Fake Flood (Different Date)
+2002-08-09,61.967,40.0,Russian Federation,Fake Flood (Different Date)
+2014-06-17,53.1175082,-7.3251863,Ireland,Real Flood
+1995-03-15,61.08033847895378,35.216525015356304,Россия,Fake Flood (Random Location)
+2024-07-11,48.6443057,2.7537863,France,Real Flood
+1988-11-25,67.36391088229333,9.958940320781615,Generated,Fake Flood (Random Location)
+2005-05-06,42.33,40.0,Russian Federation,Real Flood
+1984-08-10,47.15,40.0,Romania,Real Flood
+2015-08-25,36.00722341601498,7.501463159318487,Algérie ⵍⵣⵣⴰⵢⴻⵔ الجزائر,Fake Flood (Random Location)
+1988-10-15,65.07379963080689,20.024469696093504,Sverige,Fake Flood (Random Location)
+2017-10-21,45.429266071018404,9.349071306370902,Italia,Fake Flood (Random Location)
+2005-11-19,53.676865544167704,32.409098937550894,Беларусь,Fake Flood (Random Location)
+1987-11-27,41.54492734053442,26.35421574735549,Ελλάς,Fake Flood (Random Location)
+1988-11-26,40.07326309111838,34.252654833885614,Türkiye,Fake Flood (Random Location)
+2016-12-16,58.8915121064521,1.660478146274727,Generated,Fake Flood (Random Location)
+2005-03-09,64.92146735560377,0.8615002306991446,Generated,Fake Flood (Random Location)
+1996-05-03,36.526972337120114,13.490771843323614,Generated,Fake Flood (Random Location)
+2018-07-14,45.09,34.62,Ukraine,Real Flood
+2011-11-28,45.02141612366842,14.64023593365906,Hrvatska,Fake Flood (Random Location)
+1984-09-16,40.45895547257615,34.24412482861515,Türkiye,Fake Flood (Random Location)
+2022-11-23,37.32780209248516,-5.575113747070212,España,Fake Flood (Random Location)
+2005-08-16,39.591,2.936,Spain,Fake Flood (Different Date)
+2016-12-19,63.31593707401167,25.63258110415738,Suomi / Finland,Fake Flood (Random Location)
+1984-06-14,41.35011283555608,4.753324214948533,Generated,Fake Flood (Random Location)
+2009-06-14,42.698,23.9,Bulgaria,Fake Flood (Different Date)
+1987-08-20,53.1175082,-7.3251863,Ireland,Fake Flood (Different Date)
+1990-07-15,42.76,20.8,Serbia,Real Flood
+2006-02-19,51.63932106447237,13.55856855924927,Deutschland,Fake Flood (Random Location)
+1982-06-21,59.461102330552066,-9.47685855368989,Generated,Fake Flood (Random Location)
+1990-06-29,66.20793921916467,-9.16764702951112,Generated,Fake Flood (Random Location)
+2019-04-25,64.07911175328218,1.3364481364509881,Generated,Fake Flood (Random Location)
+1980-09-02,52.883,40.0,Russian Federation,Fake Flood (Different Date)
+2013-07-11,36.66685525963527,3.0943672858546574,Algérie ⵍⵣⵣⴰⵢⴻⵔ الجزائر,Fake Flood (Random Location)
+2002-10-28,51.72528799361221,-6.935378885736862,Generated,Fake Flood (Random Location)
+2011-06-26,54.2762387,-1.9736583,United Kingdom of Great Britain and Northern Ireland,Fake Flood (Different Date)
+2015-08-24,60.7047988950994,-8.471890389929595,Generated,Fake Flood (Random Location)
+1986-05-31,43.34620966608565,23.258051688417616,България,Fake Flood (Random Location)
+1980-03-24,68.89338670849543,9.745836683048257,Generated,Fake Flood (Random Location)
+2020-04-11,53.2732,-1.51,United Kingdom of Great Britain and Northern Ireland,Real Flood
+2020-06-04,52.95758344759953,26.643501458880777,Беларусь,Fake Flood (Random Location)
+1989-04-28,44.3289,39.25,Russian Federation,Real Flood
+1997-01-29,66.9161837808988,0.3954934782703283,Generated,Fake Flood (Random Location)
+2021-04-19,64.84263013482021,-8.999246154312376,Generated,Fake Flood (Random Location)
+1991-10-01,55.007130603620965,37.95501990101354,Россия,Fake Flood (Random Location)
+2013-08-17,38.64,-0.27,Spain,Real Flood
+2002-05-27,59.51984024191516,25.94925429548328,Eesti,Fake Flood (Random Location)
+2006-08-26,50.85,4.35,Belgium,Fake Flood (Different Date)
+2008-07-13,52.883,40.0,Russian Federation,Real Flood
+2020-09-10,44.885,15.215,Albania,Real Flood
+1984-08-11,54.25807820734758,11.21193160540555,Deutschland,Fake Flood (Random Location)
+2004-01-13,37.8930782837163,25.715948575090643,Ελλάς,Fake Flood (Random Location)
+2000-11-12,54.35270025487996,35.617938253750864,Россия,Fake Flood (Random Location)
+1982-01-19,40.704642232055924,-2.5146770238498286,España,Fake Flood (Random Location)
+2010-10-10,69.97901716910837,14.947780088178522,Generated,Fake Flood (Random Location)
+2016-06-18,68.6925807044141,29.224838001289356,Россия,Fake Flood (Random Location)
+1996-05-08,45.13,11.14,Italy,Fake Flood (Different Date)
+2002-06-29,41.4571,26.6,Greece,Real Flood
+2010-03-16,45.06400573966762,23.27137168401123,România,Fake Flood (Random Location)
+2009-10-15,67.08924288181841,9.973033050775769,Generated,Fake Flood (Random Location)
+1980-09-25,46.16659153592153,0.47687709795829747,France,Fake Flood (Random Location)
+1986-10-30,58.99133352309681,13.475415351569527,Sverige,Fake Flood (Random Location)
+2017-04-12,46.76706249635719,37.641851903417795,Россия,Fake Flood (Random Location)
+2001-03-01,39.64469503338746,13.754676716827007,Generated,Fake Flood (Random Location)
+2023-12-14,68.7622823327759,18.610040988771466,Norge,Fake Flood (Random Location)
+1996-08-22,42.344828203686966,12.470315648683592,Italia,Fake Flood (Random Location)
+2002-06-28,55.99899557332573,-3.34641925625482,United Kingdom,Fake Flood (Random Location)
+2004-08-10,51.529328256864915,-0.1032910446027735,United Kingdom,Fake Flood (Random Location)
+1988-07-17,49.64547842006156,16.819314751111467,Česko,Fake Flood (Random Location)
+2018-07-16,63.52442080889158,17.76729031549031,Sverige,Fake Flood (Random Location)
+1984-08-22,63.47406178116693,-3.8393800438932004,Generated,Fake Flood (Random Location)
+1996-10-29,47.401517116265985,32.40995419439055,Україна,Fake Flood (Random Location)
+1997-08-20,54.04,-2.13,United Kingdom of Great Britain and Northern Ireland,Fake Flood (Different Date)
+1988-08-08,64.57936814519064,15.041293977403857,Sverige,Fake Flood (Random Location)
+2016-12-20,40.866,19.941,Albania,Real Flood
+2019-02-09,37.811,-5.87,Spain,Real Flood
+2014-07-21,39.1565691583294,-3.4224004677523983,España,Fake Flood (Random Location)
+1985-03-01,46.42062082852006,8.017399591087784,Schweiz/Suisse/Svizzera/Svizra,Fake Flood (Random Location)
+2016-06-06,58.70312545318403,30.833027043115585,Россия,Fake Flood (Random Location)
+2006-05-29,45.749,27.553,Romania,Real Flood
+1998-04-21,40.0636860562968,30.245452010587222,Türkiye,Fake Flood (Random Location)
+1993-05-07,69.64187244470733,16.321495233698506,Generated,Fake Flood (Random Location)
+1980-10-04,40.18915718376683,15.287976286469338,Italia,Fake Flood (Random Location)
+2002-06-22,46.09603353525726,21.483738590596555,România,Fake Flood (Random Location)
+1995-09-23,61.28636414072052,-2.963702561508943,Generated,Fake Flood (Random Location)
+1995-07-14,42.698,23.9,Bulgaria,Real Flood
+2000-12-13,36.235306350719156,21.93164265892749,Generated,Fake Flood (Random Location)
+2018-08-27,53.17238866701854,39.03521226609618,Россия,Fake Flood (Random Location)
+1980-09-03,55.989883814777265,-2.709399279860577,United Kingdom,Fake Flood (Random Location)
+2013-08-26,50.928304360859066,17.07438574810238,Polska,Fake Flood (Random Location)
+2012-11-28,55.15512400194095,38.13794631590086,Россия,Fake Flood (Random Location)
+2004-07-27,44.76590789728208,6.627772032050451,France,Fake Flood (Random Location)
+2009-08-31,35.71763479174515,32.673459372160934,Generated,Fake Flood (Random Location)
+1987-06-21,52.43117784555739,-5.943995877903726,Generated,Fake Flood (Random Location)
+1989-11-05,52.729540026311156,8.644453583207376,Deutschland,Fake Flood (Random Location)
+2019-09-05,65.53826523363158,-0.10433204674140839,Generated,Fake Flood (Random Location)
+2010-10-30,52.92,-1.65,United Kingdom of Great Britain and Northern Ireland,Real Flood
+1994-10-21,36.78101742722441,30.766781071888488,Türkiye,Fake Flood (Random Location)
+1991-11-08,50.74928379876268,13.999989470369094,Česko,Fake Flood (Random Location)
+1985-03-14,44.0617,24.49,Serbia,Real Flood
+1994-05-12,44.0617,24.49,Serbia,Fake Flood (Different Date)
+2011-01-15,63.27703929203217,9.574014193265494,Norge,Fake Flood (Random Location)
+1987-04-08,66.609152603666,32.85725230344962,Россия,Fake Flood (Random Location)
+2015-01-15,45.82,27.24,Romania,Real Flood
+2012-07-01,44.249955411557366,31.08689536056592,Generated,Fake Flood (Random Location)
+1989-04-23,37.57094545862678,29.598688427493236,Türkiye,Fake Flood (Random Location)
+2002-08-09,54.13587747686077,-7.111654490184208,Éire / Ireland,Fake Flood (Random Location)
+2003-10-30,53.45,-1.19,United Kingdom of Great Britain and Northern Ireland,Real Flood
+1995-12-25,41.65,-7.87,Spain,Real Flood
+2012-11-20,57.46703889972257,3.8862225278289344,Generated,Fake Flood (Random Location)
+2005-10-19,64.73878897123738,19.523993715502144,Sverige,Fake Flood (Random Location)
+1990-09-24,42.52202320736129,-4.906762684542173,España,Fake Flood (Random Location)
+2001-02-12,68.00364149306026,31.482066503532778,Россия,Fake Flood (Random Location)
+2004-05-15,40.3,9.01,Italy,Fake Flood (Different Date)
+1990-06-14,59.86344010042228,9.886408622825773,Norge,Fake Flood (Random Location)
+1992-06-21,50.79,40.0,Russian Federation,Real Flood
+2015-11-19,59.66498052665944,34.708462598653156,Россия,Fake Flood (Random Location)
+1999-12-12,48.61071061139654,6.377529792046808,France,Fake Flood (Random Location)
+1990-02-21,56.74228297132804,2.980635058306822,Generated,Fake Flood (Random Location)
+2019-12-10,39.76032070390045,10.195671936468585,Generated,Fake Flood (Random Location)
+2020-09-21,64.2827463292813,-1.3814113772410401,Generated,Fake Flood (Random Location)
+2020-07-26,44.72797752605484,-1.7754041547319819,Generated,Fake Flood (Random Location)
+1994-08-30,37.465260495160244,8.581368716506315,Generated,Fake Flood (Random Location)
+2005-02-22,47.15,40.0,Romania,Fake Flood (Different Date)
+2002-09-24,56.132733111261345,2.989210145162083,Generated,Fake Flood (Random Location)
+1994-04-30,52.009494483499225,-6.044229073603965,Generated,Fake Flood (Random Location)
+2020-04-08,42.555,24.26,Bulgaria,Real Flood
+2019-12-22,67.55323447638565,31.87203568434964,Россия,Fake Flood (Random Location)
+1988-03-27,65.68805969551758,33.31981852771768,Россия,Fake Flood (Random Location)
+1998-12-27,49.86,16.09,Germany,Real Flood
+1994-08-09,50.42933506427117,39.395142156367385,Россия,Fake Flood (Random Location)
+2013-09-01,38.05,-1.091,Spain,Real Flood
+2008-12-12,42.6,20.83,Serbia Montenegro,Real Flood
+2020-05-24,44.422,9.33,Italy,Real Flood
+2008-01-22,46.343108681354224,-1.3545728650922815,France,Fake Flood (Random Location)
+1981-06-07,41.79251715723038,13.454407112296028,Italia,Fake Flood (Random Location)
+1985-08-08,40.3,9.01,Italy,Fake Flood (Different Date)
+2010-05-02,37.31379340082111,6.674283265041751,Generated,Fake Flood (Random Location)
+2006-09-08,46.88381828661171,22.38668342920588,România,Fake Flood (Random Location)
+1987-02-13,45.20327085009923,4.737187954095965,France,Fake Flood (Random Location)
+2006-03-24,39.5966853,16.3330556,Italy,Real Flood
+1983-09-29,41.74,25.62,Bulgaria,Fake Flood (Different Date)
+2010-07-19,51.976488441253295,26.936468788060658,Беларусь,Fake Flood (Random Location)
+1983-05-02,53.06873908273372,21.193459163061043,Polska,Fake Flood (Random Location)
+2023-06-23,53.92319591029063,-6.781016822225147,Éire / Ireland,Fake Flood (Random Location)
+1990-02-28,62.63345854928886,-8.710063274059017,Generated,Fake Flood (Random Location)
+1987-02-01,54.717601018650456,-5.807666563127008,United Kingdom,Fake Flood (Random Location)
+1992-01-25,61.757407351261335,33.605951499111775,Россия,Fake Flood (Random Location)
+1981-05-11,41.7575,21.19,North Macedonia,Real Flood
+2013-07-07,62.15690742231023,23.341755491366655,Suomi / Finland,Fake Flood (Random Location)
+1984-05-30,54.16278360669538,22.037158366972392,Polska,Fake Flood (Random Location)
+2004-09-27,48.1462493714974,-7.592766162009142,Generated,Fake Flood (Random Location)
+1994-09-05,62.76284696155925,18.746339794910767,Sverige,Fake Flood (Random Location)
+2003-01-27,39.59595393038258,9.589670943874673,Italia,Fake Flood (Random Location)
+2014-10-04,65.50510975634546,31.123012908526576,Россия,Fake Flood (Random Location)
+2007-05-03,50.11925717731672,10.29156664114766,Deutschland,Fake Flood (Random Location)
+1985-01-06,45.946,24.989,Romania,Real Flood
+2020-11-30,44.5,23.87,Romania,Real Flood
+2011-08-03,49.04336863217898,30.667195526523003,Україна,Fake Flood (Random Location)
+2011-01-20,64.12747900807265,21.75344228384432,Generated,Fake Flood (Random Location)
+1985-06-26,41.0442338912596,2.4526318648642267,Generated,Fake Flood (Random Location)
+1980-04-16,45.486,3.338,France,Real Flood
+1996-11-11,66.38539411227124,-8.9438057011449,Generated,Fake Flood (Random Location)
+2000-11-25,45.65716321622652,32.98467496023241,Україна,Fake Flood (Random Location)
+2018-06-05,45.749,27.553,Romania,Fake Flood (Different Date)
+1999-12-29,35.21877689110528,24.602353055089303,Ελλάς,Fake Flood (Random Location)
+2017-10-13,35.502223041777654,-1.2178541209935911,Algérie ⵍⵣⵣⴰⵢⴻⵔ الجزائر,Fake Flood (Random Location)
+2010-04-04,35.82507269024071,37.96028344284192,سوريا,Fake Flood (Random Location)
+2014-06-18,65.86268674419026,-4.672561969950186,Generated,Fake Flood (Random Location)
+1987-11-11,55.66355473156708,10.748055283776758,Danmark,Fake Flood (Random Location)
+1981-05-27,45.26,20.75,Serbia Montenegro,Real Flood
+1983-07-13,51.285925474038635,6.3426284794807195,Deutschland,Fake Flood (Random Location)
+1986-12-16,51.660228091258304,1.3640581375951069,United Kingdom,Fake Flood (Random Location)
+1997-10-10,36.83033204598227,33.60670172349831,Türkiye,Fake Flood (Random Location)
+1981-05-27,48.59,24.79,Ukraine,Real Flood
+2000-06-04,42.0408,21.58,North Macedonia,Real Flood
+2002-04-16,45.556756214784556,37.077900311417075,Россия,Fake Flood (Random Location)
+2005-10-15,53.922049187544935,2.55256462876142,Generated,Fake Flood (Random Location)
+2023-01-28,40.670694127501434,25.76802091785644,Ελλάς,Fake Flood (Random Location)
+2010-06-27,42.065364503345805,-8.11982245795779,Portugal,Fake Flood (Random Location)
+2000-11-22,59.46829139821787,5.2214495189190995,Norge,Fake Flood (Random Location)
+2000-06-22,69.61416096260483,30.463492445191072,Norge,Fake Flood (Random Location)
+2024-02-28,65.00946262053556,-0.5873128573876478,Generated,Fake Flood (Random Location)
+2013-04-04,62.36781903370303,23.23052669556248,Suomi / Finland,Fake Flood (Random Location)
+1986-01-28,61.42354917208972,24.451448295503717,Suomi / Finland,Fake Flood (Random Location)
+1990-05-16,53.186662552912104,3.6137859353201716,Generated,Fake Flood (Random Location)
+2018-11-24,53.22702680147087,-3.7032955356222885,United Kingdom,Fake Flood (Random Location)
+2017-11-23,48.407,10.22,Germany,Real Flood
+1980-03-09,44.5391105,18.675193,Bosnia and Herzegovina,Real Flood
+1983-10-25,62.21733153399151,21.145666244920207,Suomi / Finland,Fake Flood (Random Location)
+2012-06-30,41.65,-0.65,Spain,Real Flood
+2002-12-06,55.736357454169735,32.813043730148266,Россия,Fake Flood (Random Location)
+1990-01-15,39.88224584122997,32.90394925431292,Türkiye,Fake Flood (Random Location)
+2000-08-19,44.92718708489936,5.538273446909084,France,Fake Flood (Random Location)
+1995-02-04,38.261,23.529,Greece,Real Flood
+2024-09-17,41.74,25.62,Bulgaria,Real Flood
+2018-12-01,49.86,16.09,Austria,Real Flood
+1998-12-14,45.685596473528996,15.639000936588864,Hrvatska,Fake Flood (Random Location)
+1995-06-14,48.67,19.08,Slovakia,Fake Flood (Different Date)
+1987-02-21,49.02748208199817,30.794302636177896,Україна,Fake Flood (Random Location)
+2014-12-13,54.0,-1.66,United Kingdom of Great Britain and Northern Ireland,Real Flood
+2000-08-11,50.8561743189477,0.29278601375120417,United Kingdom,Fake Flood (Random Location)
+2023-08-23,54.47854110638728,37.72293698110548,Россия,Fake Flood (Random Location)
+1997-07-17,42.36339358830094,0.29009440794492747,España,Fake Flood (Random Location)
+2005-04-13,47.4,15.71,Austria,Real Flood
+1985-10-02,37.08045531063123,19.032901336332984,Generated,Fake Flood (Random Location)
+2008-08-05,53.09095352708599,-1.6263120163619824,United Kingdom,Fake Flood (Random Location)
+2015-04-17,50.45279256262348,14.839694826192826,Česko,Fake Flood (Random Location)
+2001-10-19,51.549496893771384,22.46892535907665,Polska,Fake Flood (Random Location)
+2006-10-19,69.5252460816532,14.547971481009572,Generated,Fake Flood (Random Location)
+2002-01-03,58.162586693405814,23.897244970988602,Eesti,Fake Flood (Random Location)
+2013-12-11,42.555,24.26,Bulgaria,Fake Flood (Different Date)
+2001-12-08,39.84848203694675,25.724502946421055,Generated,Fake Flood (Random Location)
+1998-12-21,38.100971505727514,20.624243170515335,Ελλάς,Fake Flood (Random Location)
+2008-02-21,41.74,25.62,Bulgaria,Fake Flood (Different Date)
+2011-02-27,46.8147,22.86,Romania,Real Flood
+2000-11-02,54.2762387,-1.9736583,United Kingdom of Great Britain and Northern Ireland,Fake Flood (Different Date)
+2008-02-09,68.87992077956488,-3.106305832525093,Generated,Fake Flood (Random Location)
+2010-09-28,40.3,9.01,Italy,Fake Flood (Different Date)
+1990-11-11,54.355989922573244,25.26285918978568,Lietuva,Fake Flood (Random Location)
+1987-01-05,44.79818312666741,35.052491109491235,Україна,Fake Flood (Random Location)
+2007-05-22,68.45283477816145,36.004356997739315,Россия,Fake Flood (Random Location)
+2007-12-15,58.25475823888535,10.361603378998243,Generated,Fake Flood (Random Location)
+1987-09-18,56.92420143220056,10.050339627714703,Danmark,Fake Flood (Random Location)
+2019-05-11,67.94382094298507,30.597839266737104,Россия,Fake Flood (Random Location)
+2003-02-02,48.40747304487148,16.372774098690044,Österreich,Fake Flood (Random Location)
+2013-03-11,50.81194203930841,22.00545523032963,Polska,Fake Flood (Random Location)
+2020-06-18,44.99795473319669,-4.7939196592519355,Generated,Fake Flood (Random Location)
+2014-11-25,48.67,19.08,Slovakia,Real Flood
+1987-06-06,51.22093810274146,-8.47527214542085,Generated,Fake Flood (Random Location)
+2023-11-28,53.26,-1.8,United Kingdom of Great Britain and Northern Ireland,Fake Flood (Different Date)
+2017-05-18,45.79935735970926,34.25051873632481,Україна,Fake Flood (Random Location)
+2010-10-20,59.56378754947731,36.553256455389345,Россия,Fake Flood (Random Location)
+2013-05-30,43.5,6.6,France,Real Flood
+1990-10-11,42.033704011567,39.56718076616091,Generated,Fake Flood (Random Location)
+2017-06-12,46.61609978505726,37.4150408001211,Generated,Fake Flood (Random Location)
+1998-02-17,39.10039563544845,29.319695101636917,Türkiye,Fake Flood (Random Location)
+2005-11-30,49.32467775421459,19.513683418875342,Slovensko,Fake Flood (Random Location)
+1991-04-01,68.03487786419751,26.670518756668038,Suomi / Finland,Fake Flood (Random Location)
+1994-12-03,35.47241177861477,26.505998534846604,Ελλάς,Fake Flood (Random Location)
+1999-04-04,45.40350972312411,23.304494230809816,România,Fake Flood (Random Location)
+2002-01-20,53.01038535759765,18.861349260119066,Polska,Fake Flood (Random Location)
+1989-10-24,48.380511138530416,13.378271426489107,Deutschland,Fake Flood (Random Location)
+1995-12-26,55.191753605094405,11.578057336514629,Danmark,Fake Flood (Random Location)
+2013-09-07,44.5,23.87,Ukraine,Real Flood
+2018-07-20,59.99168065386378,10.58244876947526,Norge,Fake Flood (Random Location)
+1980-10-10,49.10582899437089,0.7721939212110929,France,Fake Flood (Random Location)
+1987-06-27,36.04024925223719,-8.24156724109655,Generated,Fake Flood (Random Location)
+2007-04-16,38.214160770307615,-4.402911891767266,España,Fake Flood (Random Location)
+2020-08-06,53.88,-0.91,United Kingdom of Great Britain and Northern Ireland,Fake Flood (Different Date)
+1987-12-15,47.61,24.93,Romania,Real Flood
+2013-06-29,42.33,40.0,Russian Federation,Fake Flood (Different Date)
+2024-12-05,41.74,25.62,Greece,Real Flood
+2015-09-13,62.8474888286279,12.719281972098294,Sverige,Fake Flood (Random Location)
+1998-01-25,45.624,26.653,Romania,Real Flood
+2018-09-23,62.37840878617729,13.473484369405096,Sverige,Fake Flood (Random Location)
+2022-02-11,69.33401501443811,19.32495084926574,Norge,Fake Flood (Random Location)
+2020-08-21,68.5250723620789,-2.27046596030008,Generated,Fake Flood (Random Location)
+2016-09-10,54.04,-2.13,United Kingdom of Great Britain and Northern Ireland,Real Flood
+2010-07-31,55.7042965190134,37.62258006633511,Россия,Fake Flood (Random Location)
+2003-12-22,42.52,24.5,Bulgaria,Fake Flood (Different Date)
+2005-05-05,69.16667671902324,32.448837863492535,Россия,Fake Flood (Random Location)
+2013-12-31,63.35567215443747,-0.005808050619219074,Generated,Fake Flood (Random Location)
+2010-04-23,48.35500121410405,5.3430441377847,France,Fake Flood (Random Location)
+2015-09-01,65.24388582329996,-3.5269672288985108,Generated,Fake Flood (Random Location)
+1998-04-27,52.57996000121591,-7.898423774929094,Éire / Ireland,Fake Flood (Random Location)
+2002-08-07,55.401741802376186,6.778182384273137,Generated,Fake Flood (Random Location)
+1984-06-24,47.5614872372688,29.498159302668007,Україна,Fake Flood (Random Location)
+2018-10-23,58.537281282532554,18.166101756831765,Generated,Fake Flood (Random Location)
+1988-06-14,61.967,40.0,Russian Federation,Real Flood
+1994-09-20,54.2762387,-1.9736583,United Kingdom of Great Britain and Northern Ireland,Real Flood
+2006-06-22,45.457,40.0,Italy,Real Flood
+1994-12-12,50.09447854205334,37.32676532813261,Україна,Fake Flood (Random Location)
+1996-04-02,50.07984711535887,-8.454995220220837,Generated,Fake Flood (Random Location)
+2008-12-10,44.87,17.48,Bosnia and Herzegovina,Real Flood
+1991-10-04,37.60017975562665,19.381369035135137,Generated,Fake Flood (Random Location)
+2022-10-11,65.72557322599059,27.913880878723283,Suomi / Finland,Fake Flood (Random Location)
+1992-03-11,38.11,15.73,Italy,Real Flood
+1983-10-16,36.425450773700305,-7.657510170619316,Generated,Fake Flood (Random Location)
+1986-02-26,49.77972973187896,19.584170769599755,Polska,Fake Flood (Random Location)
+2009-06-20,52.52,-0.76,United Kingdom of Great Britain and Northern Ireland,Real Flood
+2005-09-03,53.88,-0.91,United Kingdom of Great Britain and Northern Ireland,Real Flood
+1983-01-10,67.56123220352708,19.484815180108022,Sverige,Fake Flood (Random Location)
+1983-05-22,41.65,-7.87,Portugal,Real Flood
+2004-07-28,49.86,16.09,Germany,Fake Flood (Different Date)
+2001-09-23,61.134591935502385,0.02320145522137551,Generated,Fake Flood (Random Location)
+2014-06-30,50.909887802045226,25.83096508414554,Україна,Fake Flood (Random Location)
+1988-04-11,66.26411995818371,3.0596110782134236,Generated,Fake Flood (Random Location)
+1996-03-13,44.87,17.48,Bosnia and Herzegovina,Fake Flood (Different Date)

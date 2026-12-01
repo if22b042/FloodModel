@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cf497b41e3171f44ccefbf16bdcb9976 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_cf497b41e3171f44ccefbf16bdcb9976" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cf497b41e3171f44ccefbf16bdcb9976 = L.map(
+                "map_cf497b41e3171f44ccefbf16bdcb9976",
+                {
+                    center: [46.298, 11.354],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7ab62e10b63f38592af0501683f43473 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7ab62e10b63f38592af0501683f43473.addTo(map_cf497b41e3171f44ccefbf16bdcb9976);
+        
+    
+        function geo_json_a068709de43ef4f0cbf2bd3d0233ada8_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "blue", "fillColor": "#0000FF55", "fillOpacity": 0.3, "weight": 2};
+            }
+        }
+
+        function geo_json_a068709de43ef4f0cbf2bd3d0233ada8_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_a068709de43ef4f0cbf2bd3d0233ada8 = L.geoJson(null, {
+                onEachFeature: geo_json_a068709de43ef4f0cbf2bd3d0233ada8_onEachFeature,
+            
+                style: geo_json_a068709de43ef4f0cbf2bd3d0233ada8_styler,
+            ...{
+}
+        });
+
+        function geo_json_a068709de43ef4f0cbf2bd3d0233ada8_add (data) {
+            geo_json_a068709de43ef4f0cbf2bd3d0233ada8
+                .addData(data);
+        }
+            geo_json_a068709de43ef4f0cbf2bd3d0233ada8_add({"columns": {"COAST": "Integer", "DIST_MAIN": "Float", "DIST_SINK": "Float", "ENDO": "Integer", "HYBAS_ID": "Long", "MAIN_BAS": "Long", "NEXT_DOWN": "Long", "NEXT_SINK": "Long", "ORDER_": "Integer", "PFAF_ID": "Long", "SORT": "Integer", "SUB_AREA": "Float", "UP_AREA": "Float", "aet_mm_s01": "Integer", "aet_mm_s02": "Integer", "aet_mm_s03": "Integer", "aet_mm_s04": "Integer", "aet_mm_s05": "Integer", "aet_mm_s06": "Integer", "aet_mm_s07": "Integer", "aet_mm_s08": "Integer", "aet_mm_s09": "Integer", "aet_mm_s10": "Integer", "aet_mm_s11": "Integer", "aet_mm_s12": "Integer", "aet_mm_syr": "Integer", "aet_mm_uyr": "Integer", "ari_ix_sav": "Integer", "ari_ix_uav": "Integer", "cls_cl_smj": "Integer", "cly_pc_sav": "Integer", "cly_pc_uav": "Integer", "clz_cl_smj": "Integer", "cmi_ix_s01": "Integer", "cmi_ix_s02": "Integer", "cmi_ix_s03": "Integer", "cmi_ix_s04": "Integer", "cmi_ix_s05": "Integer", "cmi_ix_s06": "Integer", "cmi_ix_s07": "Integer", "cmi_ix_s08": "Integer", "cmi_ix_s09": "Integer", "cmi_ix_s10": "Integer", "cmi_ix_s11": "Integer", "cmi_ix_s12": "Integer", "cmi_ix_syr": "Integer", "cmi_ix_uyr": "Integer", "crp_pc_sse": "Integer", "crp_pc_use": "Integer", "dis_m3_pmn": "Float", "dis_m3_pmx": "Float", "dis_m3_pyr": "Float", "dor_pc_pva": "Integer", "ele_mt_sav": "Integer", "ele_mt_smn": "Integer", "ele_mt_smx": "Integer", "ele_mt_uav": "Integer", "ero_kh_sav": "Integer", "ero_kh_uav": "Integer", "fec_cl_smj": "Integer", "fmh_cl_smj": "Integer", "for_pc_sse": "Integer", "for_pc_use": "Integer", "gad_id_smj": "Integer", "gdp_ud_sav": "Integer", "gdp_ud_ssu": "Long", "gdp_ud_usu": "Long", "gla_pc_sse": "Integer", "gla_pc_use": "Integer", "glc_cl_smj": "Integer", "glc_pc_s01": "Integer", "glc_pc_s02": "Integer", "glc_pc_s03": "Integer", "glc_pc_s04": "Integer", "glc_pc_s05": "Integer", "glc_pc_s06": "Integer", "glc_pc_s07": "Integer", "glc_pc_s08": "Integer", "glc_pc_s09": "Integer", "glc_pc_s10": "Integer", "glc_pc_s11": "Integer", "glc_pc_s12": "Integer", "glc_pc_s13": "Integer", "glc_pc_s14": "Integer", "glc_pc_s15": "Integer", "glc_pc_s16": "Integer", "glc_pc_s17": "Integer", "glc_pc_s18": "Integer", "glc_pc_s19": "Integer", "glc_pc_s20": "Integer", "glc_pc_s21": "Integer", "glc_pc_s22": "Integer", "glc_pc_u01": "Integer", "glc_pc_u02": "Integer", "glc_pc_u03": "Integer", "glc_pc_u04": "Integer", "glc_pc_u05": "Integer", "glc_pc_u06": "Integer", "glc_pc_u07": "Integer", "glc_pc_u08": "Integer", "glc_pc_u09": "Integer", "glc_pc_u10": "Integer", "glc_pc_u11": "Integer", "glc_pc_u12": "Integer", "glc_pc_u13": "Integer", "glc_pc_u14": "Integer", "glc_pc_u15": "Integer", "glc_pc_u16": "Integer", "glc_pc_u17": "Integer", "glc_pc_u18": "Integer", "glc_pc_u19": "Integer", "glc_pc_u20": "Integer", "glc_pc_u21": "Integer", "glc_pc_u22": "Integer", "gwt_cm_sav": "Integer", "hdi_ix_sav": "Integer", "hft_ix_s09": "Integer", "hft_ix_s93": "Integer", "hft_ix_u09": "Integer", "hft_ix_u93": "Integer", "inu_pc_slt": "Integer", "inu_pc_smn": "Integer", "inu_pc_smx": "Integer", "inu_pc_ult": "Integer", "inu_pc_umn": "Integer", "inu_pc_umx": "Integer", "ire_pc_sse": "Integer", "ire_pc_use": "Integer", "kar_pc_sse": "Integer", "kar_pc_use": "Integer", "lit_cl_smj": "Integer", "lka_pc_sse": "Integer", "lka_pc_use": "Integer", "lkv_mc_usu": "Integer", "nli_ix_sav": "Integer", "nli_ix_uav": "Integer", "pac_pc_sse": "Integer", "pac_pc_use": "Integer", "pet_mm_s01": "Integer", "pet_mm_s02": "Integer", "pet_mm_s03": "Integer", "pet_mm_s04": "Integer", "pet_mm_s05": "Integer", "pet_mm_s06": "Integer", "pet_mm_s07": "Integer", "pet_mm_s08": "Integer", "pet_mm_s09": "Integer", "pet_mm_s10": "Integer", "pet_mm_s11": "Integer", "pet_mm_s12": "Integer", "pet_mm_syr": "Integer", "pet_mm_uyr": "Integer", "pnv_cl_smj": "Integer", "pnv_pc_s01": "Integer", "pnv_pc_s02": "Integer", "pnv_pc_s03": "Integer", "pnv_pc_s04": "Integer", "pnv_pc_s05": "Integer", "pnv_pc_s06": "Integer", "pnv_pc_s07": "Integer", "pnv_pc_s08": "Integer", "pnv_pc_s09": "Integer", "pnv_pc_s10": "Integer", "pnv_pc_s11": "Integer", "pnv_pc_s12": "Integer", "pnv_pc_s13": "Integer", "pnv_pc_s14": "Integer", "pnv_pc_s15": "Integer", "pnv_pc_u01": "Integer", "pnv_pc_u02": "Integer", "pnv_pc_u03": "Integer", "pnv_pc_u04": "Integer", "pnv_pc_u05": "Integer", "pnv_pc_u06": "Integer", "pnv_pc_u07": "Integer", "pnv_pc_u08": "Integer", "pnv_pc_u09": "Integer", "pnv_pc_u10": "Integer", "pnv_pc_u11": "Integer", "pnv_pc_u12": "Integer", "pnv_pc_u13": "Integer", "pnv_pc_u14": "Integer", "pnv_pc_u15": "Integer", "pop_ct_ssu": "Float", "pop_ct_usu": "Float", "ppd_pk_sav": "Float", "ppd_pk_uav": "Float", "pre_mm_s01": "Integer", "pre_mm_s02": "Integer", "pre_mm_s03": "Integer", "pre_mm_s04": "Integer", "pre_mm_s05": "Integer", "pre_mm_s06": "Integer", "pre_mm_s07": "Integer", "pre_mm_s08": "Integer", "pre_mm_s09": "Integer", "pre_mm_s10": "Integer", "pre_mm_s11": "Integer", "pre_mm_s12": "Integer", "pre_mm_syr": "Integer", "pre_mm_uyr": "Integer", "prm_pc_sse": "Integer", "prm_pc_use": "Integer", "pst_pc_sse": "Integer", "pst_pc_use": "Integer", "rdd_mk_sav": "Integer", "rdd_mk_uav": "Integer", "rev_mc_usu": "Integer", "ria_ha_ssu": "Float", "ria_ha_usu": "Float", "riv_tc_ssu": "Float", "riv_tc_usu": "Float", "run_mm_syr": "Integer", "sgr_dk_sav": "Integer", "slp_dg_sav": "Integer", "slp_dg_uav": "Integer", "slt_pc_sav": "Integer", "slt_pc_uav": "Integer", "snd_pc_sav": "Integer", "snd_pc_uav": "Integer", "snw_pc_s01": "Integer", "snw_pc_s02": "Integer", "snw_pc_s03": "Integer", "snw_pc_s04": "Integer", "snw_pc_s05": "Integer", "snw_pc_s06": "Integer", "snw_pc_s07": "Integer", "snw_pc_s08": "Integer", "snw_pc_s09": "Integer", "snw_pc_s10": "Integer", "snw_pc_s11": "Integer", "snw_pc_s12": "Integer", "snw_pc_smx": "Integer", "snw_pc_syr": "Integer", "snw_pc_uyr": "Integer", "soc_th_sav": "Integer", "soc_th_uav": "Integer", "swc_pc_s01": "Integer", "swc_pc_s02": "Integer", "swc_pc_s03": "Integer", "swc_pc_s04": "Integer", "swc_pc_s05": "Integer", "swc_pc_s06": "Integer", "swc_pc_s07": "Integer", "swc_pc_s08": "Integer", "swc_pc_s09": "Integer", "swc_pc_s10": "Integer", "swc_pc_s11": "Integer", "swc_pc_s12": "Integer", "swc_pc_syr": "Integer", "swc_pc_uyr": "Integer", "system:index": "String", "tbi_cl_smj": "Integer", "tec_cl_smj": "Integer", "tmp_dc_s01": "Integer", "tmp_dc_s02": "Integer", "tmp_dc_s03": "Integer", "tmp_dc_s04": "Integer", "tmp_dc_s05": "Integer", "tmp_dc_s06": "Integer", "tmp_dc_s07": "Integer", "tmp_dc_s08": "Integer", "tmp_dc_s09": "Integer", "tmp_dc_s10": "Integer", "tmp_dc_s11": "Integer", "tmp_dc_s12": "Integer", "tmp_dc_smn": "Integer", "tmp_dc_smx": "Integer", "tmp_dc_syr": "Integer", "tmp_dc_uyr": "Integer", "urb_pc_sse": "Integer", "urb_pc_use": "Integer", "wet_cl_smj": "Integer", "wet_pc_s01": "Integer", "wet_pc_s02": "Integer", "wet_pc_s03": "Integer", "wet_pc_s04": "Integer", "wet_pc_s05": "Integer", "wet_pc_s06": "Integer", "wet_pc_s07": "Integer", "wet_pc_s08": "Integer", "wet_pc_s09": "Integer", "wet_pc_sg1": "Integer", "wet_pc_sg2": "Integer", "wet_pc_u01": "Integer", "wet_pc_u02": "Integer", "wet_pc_u03": "Integer", "wet_pc_u04": "Integer", "wet_pc_u05": "Integer", "wet_pc_u06": "Integer", "wet_pc_u07": "Integer", "wet_pc_u08": "Integer", "wet_pc_u09": "Integer", "wet_pc_ug1": "Integer", "wet_pc_ug2": "Integer"}, "features": [{"geometry": {"coordinates": [[[11.308333781144025, 46.27916823414757], [11.310759487825544, 46.27952047054158], [11.31424204292284, 46.28298073463629], [11.319089131206788, 46.28368529746359], [11.32257616791844, 46.2871455435717], [11.32742320140488, 46.287854535389215], [11.330910199484926, 46.29131484545842], [11.33575722039092, 46.29201937970525], [11.339244304136688, 46.295479592885314], [11.35659015886281, 46.29618859666986], [11.360077190993911, 46.29964888132936], [11.362498439050468, 46.300001122539605], [11.363408146058216, 46.30354170504405], [11.37500180608132, 46.304165959741354], [11.374645082787763, 46.314925766585716], [11.369120247798163, 46.320477317095765], [11.355907954406174, 46.32118630970313], [11.348256147124141, 46.3288113686203], [11.335788437446851, 46.32952041351388], [11.331249146448904, 46.325012247448946], [11.323258435079389, 46.332980671340444], [11.305908060940675, 46.333685186978634], [11.3003519588927, 46.33921451172904], [11.299999740574378, 46.358335103795866], [11.295834948847363, 46.358335128774065], [11.295478207446498, 46.36075640645142], [11.289957791196786, 46.36630798200445], [11.285075070656891, 46.36702140731863], [11.27951906685751, 46.37254627651102], [11.27881451867538, 46.39337915027727], [11.282979361099633, 46.397575196381986], [11.283688334574617, 46.402422247485084], [11.287148601437702, 46.405909247190905], [11.287853107263878, 46.41075633605356], [11.295478200389097, 46.418408101716615], [11.2961871458639, 46.43088020072022], [11.28995776768793, 46.43714077131833], [11.287500901041396, 46.43750201176044], [11.285289175250904, 46.43806832266392], [11.28137849660227, 46.441100491557094], [11.272790274232074, 46.44223312445408], [11.264710389791428, 46.449434542134405], [11.238713799715418, 46.45056712901866], [11.236582388954295, 46.44225538076714], [11.20833394395726, 46.44166675493353], [11.207981731216929, 46.43924103028307], [11.20452141638384, 46.43575850702028], [11.204164755439049, 46.429167908195694], [11.204521459291923, 46.42674215548188], [11.208320582521658, 46.42291625351014], [11.203812418785724, 46.41838138698879], [11.204521443508046, 46.41007407977268], [11.208686228856092, 46.405878077668945], [11.207981700810185, 46.393410429616765], [11.20452149351242, 46.389923404783794], [11.203812417274724, 46.385076330049856], [11.196187381535339, 46.37742455326036], [11.195478351105429, 46.368408219477686], [11.187514451797801, 46.36041752999297], [11.200352148060821, 46.34754851000904], [11.199643226651864, 46.339214496172765], [11.177423451681522, 46.31702153136591], [11.175002198526116, 46.31666481288995], [11.174645501118139, 46.30587821425521], [11.169089412607713, 46.30035342512954], [11.164211211055484, 46.29963998377787], [11.158686389563513, 46.29409282265255], [11.158334101147895, 46.29166706848722], [11.16164724322719, 46.2908154223341], [11.163466507579656, 46.28372987159326], [11.170088270476938, 46.27859746956842], [11.185543517335356, 46.27973450662131], [11.193623413930835, 46.286931532077844], [11.232417623727962, 46.28809980303648], [11.233902434513864, 46.293878807878755], [11.236934611414238, 46.29778942574837], [11.238067289512605, 46.30220836441637], [11.245264263250242, 46.310288315990306], [11.246972052992097, 46.31693233256801], [11.251957340622903, 46.31306633555617], [11.258333905807776, 46.31249997184203], [11.260469781069173, 46.31185789377671], [11.26453203132123, 46.30897734748067], [11.270855071228128, 46.30707327296601], [11.274355391919999, 46.302137063923155], [11.27577346209357, 46.28826922840823], [11.28963675854372, 46.286855746971085], [11.293699049841148, 46.283975141264214], [11.297966385962521, 46.28269087818819], [11.302033083698294, 46.279810355092806], [11.308333781144025, 46.27916823414757]]], "type": "Polygon"}, "id": "001b0000000000001aa1", "properties": {"COAST": 0, "DIST_MAIN": 287.1, "DIST_SINK": 287.1, "ENDO": 0, "HYBAS_ID": 2121174010, "MAIN_BAS": 2120012980, "NEXT_DOWN": 2120527080, "NEXT_SINK": 2120012980, "ORDER_": 1, "PFAF_ID": 214040700200, "SORT": 252546, "SUB_AREA": 150.9, "UP_AREA": 7257.5, "aet_mm_s01": 13, "aet_mm_s02": 23, "aet_mm_s03": 49, "aet_mm_s04": 74, "aet_mm_s05": 96, "aet_mm_s06": 102, "aet_mm_s07": 100, "aet_mm_s08": 81, "aet_mm_s09": 56, "aet_mm_s10": 32, "aet_mm_s11": 17, "aet_mm_s12": 11, "aet_mm_syr": 654, "aet_mm_uyr": 541, "ari_ix_sav": 93, "ari_ix_uav": 193, "cls_cl_smj": 61, "cly_pc_sav": 18, "cly_pc_uav": 13, "clz_cl_smj": 10, "cmi_ix_s01": 56, "cmi_ix_s02": 31, "cmi_ix_s03": -7, "cmi_ix_s04": -28, "cmi_ix_s05": -28, "cmi_ix_s06": -37, "cmi_ix_s07": -38, "cmi_ix_s08": -19, "cmi_ix_s09": -8, "cmi_ix_s10": 40, "cmi_ix_s11": 71, "cmi_ix_s12": 67, "cmi_ix_syr": -8, "cmi_ix_uyr": 33, "crp_pc_sse": 1, "crp_pc_use": 6, "dis_m3_pmn": 19.563, "dis_m3_pmx": 297.12, "dis_m3_pyr": 117.181, "dor_pc_pva": 43, "ele_mt_sav": 753, "ele_mt_smn": 206, "ele_mt_smx": 2081, "ele_mt_uav": 1768, "ero_kh_sav": 1651, "ero_kh_uav": 4651, "fec_cl_smj": 415, "fmh_cl_smj": 5, "for_pc_sse": 99, "for_pc_use": 70, "gad_id_smj": 112, "gdp_ud_sav": 43134, "gdp_ud_ssu": 810669248, "gdp_ud_usu": 20998983680, "gla_pc_sse": 0, "gla_pc_use": 0, "glc_cl_smj": 2, "glc_pc_s01": 0, "glc_pc_s02": 54, "glc_pc_s03": 0, "glc_pc_s04": 25, "glc_pc_s05": 0, "glc_pc_s06": 20, "glc_pc_s07": 0, "glc_pc_s08": 0, "glc_pc_s09": 0, "glc_pc_s10": 0, "glc_pc_s11": 0, "glc_pc_s12": 0, "glc_pc_s13": 0, "glc_pc_s14": 0, "glc_pc_s15": 0, "glc_pc_s16": 0, "glc_pc_s17": 0, "glc_pc_s18": 0, "glc_pc_s19": 0, "glc_pc_s20": 0, "glc_pc_s21": 0, "glc_pc_s22": 1, "glc_pc_u01": 0, "glc_pc_u02": 18, "glc_pc_u03": 0, "glc_pc_u04": 47, "glc_pc_u05": 0, "glc_pc_u06": 6, "glc_pc_u07": 0, "glc_pc_u08": 0, "glc_pc_u09": 0, "glc_pc_u10": 0, "glc_pc_u11": 0, "glc_pc_u12": 0, "glc_pc_u13": 10, "glc_pc_u14": 17, "glc_pc_u15": 0, "glc_pc_u16": 0, "glc_pc_u17": 0, "glc_pc_u18": 0, "glc_pc_u19": 0, "glc_pc_u20": 0, "glc_pc_u21": 2, "glc_pc_u22": 0, "gwt_cm_sav": 524, "hdi_ix_sav": 906, "hft_ix_s09": 189, "hft_ix_s93": 190, "hft_ix_u09": 124, "hft_ix_u93": 102, "inu_pc_slt": 10, "inu_pc_smn": 6, "inu_pc_smx": 7, "inu_pc_ult": 1, "inu_pc_umn": 0, "inu_pc_umx": 0, "ire_pc_sse": 20, "ire_pc_use": 6, "kar_pc_sse": 0, "kar_pc_use": 20, "lit_cl_smj": 6, "lka_pc_sse": 9, "lka_pc_use": 2, "lkv_mc_usu": 202, "nli_ix_sav": 2284, "nli_ix_uav": 1100, "pac_pc_sse": 16, "pac_pc_use": 21, "pet_mm_s01": 14, "pet_mm_s02": 24, "pet_mm_s03": 50, "pet_mm_s04": 82, "pet_mm_s05": 117, "pet_mm_s06": 138, "pet_mm_s07": 151, "pet_mm_s08": 126, "pet_mm_s09": 85, "pet_mm_s10": 45, "pet_mm_s11": 21, "pet_mm_s12": 13, "pet_mm_syr": 865, "pet_mm_uyr": 596, "pnv_cl_smj": 7, "pnv_pc_s01": 0, "pnv_pc_s02": 0, "pnv_pc_s03": 0, "pnv_pc_s04": 0, "pnv_pc_s05": 0, "pnv_pc_s06": 0, "pnv_pc_s07": 70, "pnv_pc_s08": 30, "pnv_pc_s09": 0, "pnv_pc_s10": 0, "pnv_pc_s11": 0, "pnv_pc_s12": 0, "pnv_pc_s13": 0, "pnv_pc_s14": 0, "pnv_pc_s15": 0, "pnv_pc_u01": 0, "pnv_pc_u02": 0, "pnv_pc_u03": 0, "pnv_pc_u04": 0, "pnv_pc_u05": 0, "pnv_pc_u06": 41, "pnv_pc_u07": 25, "pnv_pc_u08": 16, "pnv_pc_u09": 0, "pnv_pc_u10": 5, "pnv_pc_u11": 0, "pnv_pc_u12": 0, "pnv_pc_u13": 10, "pnv_pc_u14": 0, "pnv_pc_u15": 4, "pop_ct_ssu": 23.995, "pop_ct_usu": 491.53, "ppd_pk_sav": 160.197, "ppd_pk_uav": 68.558, "pre_mm_s01": 33, "pre_mm_s02": 34, "pre_mm_s03": 46, "pre_mm_s04": 57, "pre_mm_s05": 81, "pre_mm_s06": 85, "pre_mm_s07": 91, "pre_mm_s08": 99, "pre_mm_s09": 77, "pre_mm_s10": 75, "pre_mm_s11": 72, "pre_mm_s12": 39, "pre_mm_syr": 789, "pre_mm_uyr": 978, "prm_pc_sse": 0, "prm_pc_use": 8, "pst_pc_sse": 0, "pst_pc_use": 5, "rdd_mk_sav": 1173, "rdd_mk_uav": 512, "rev_mc_usu": 159, "ria_ha_ssu": 55.849, "ria_ha_usu": 1962.466, "riv_tc_ssu": 970.668, "riv_tc_usu": 17382.463, "run_mm_syr": 488, "sgr_dk_sav": 380, "slp_dg_sav": 173, "slp_dg_uav": 233, "slt_pc_sav": 39, "slt_pc_uav": 36, "snd_pc_sav": 43, "snd_pc_uav": 50, "snw_pc_s01": 48, "snw_pc_s02": 30, "snw_pc_s03": 15, "snw_pc_s04": 4, "snw_pc_s05": 1, "snw_pc_s06": 0, "snw_pc_s07": 0, "snw_pc_s08": 0, "snw_pc_s09": 2, "snw_pc_s10": 9, "snw_pc_s11": 24, "snw_pc_s12": 35, "snw_pc_smx": 48, "snw_pc_syr": 14, "snw_pc_uyr": 37, "soc_th_sav": 69, "soc_th_uav": 90, "swc_pc_s01": 96, "swc_pc_s02": 98, "swc_pc_s03": 97, "swc_pc_s04": 92, "swc_pc_s05": 84, "swc_pc_s06": 76, "swc_pc_s07": 68, "swc_pc_s08": 65, "swc_pc_s09": 67, "swc_pc_s10": 73, "swc_pc_s11": 83, "swc_pc_s12": 92, "swc_pc_syr": 83, "swc_pc_uyr": 95, "tbi_cl_smj": 5, "tec_cl_smj": 689, "tmp_dc_s01": -14, "tmp_dc_s02": 10, "tmp_dc_s03": 51, "tmp_dc_s04": 93, "tmp_dc_s05": 133, "tmp_dc_s06": 168, "tmp_dc_s07": 190, "tmp_dc_s08": 182, "tmp_dc_s09": 155, "tmp_dc_s10": 89, "tmp_dc_s11": 41, "tmp_dc_s12": -1, "tmp_dc_smn": -14, "tmp_dc_smx": 190, "tmp_dc_syr": 92, "tmp_dc_uyr": 30, "urb_pc_sse": 13, "urb_pc_use": 2, "wet_cl_smj": 1, "wet_pc_s01": 1, "wet_pc_s02": 0, "wet_pc_s03": 0, "wet_pc_s04": 0, "wet_pc_s05": 0, "wet_pc_s06": 0, "wet_pc_s07": 0, "wet_pc_s08": 0, "wet_pc_s09": 0, "wet_pc_sg1": 1, "wet_pc_sg2": 0, "wet_pc_u01": 0, "wet_pc_u02": 0, "wet_pc_u03": 0, "wet_pc_u04": 0, "wet_pc_u05": 0, "wet_pc_u06": 0, "wet_pc_u07": 0, "wet_pc_u08": 1, "wet_pc_u09": 0, "wet_pc_ug1": 1, "wet_pc_ug2": 1}, "type": "Feature"}], "id": "WWF/HydroATLAS/v1/Basins/level12", "properties": {"system:asset_size": 975173816}, "type": "FeatureCollection", "version": 1653685659267519});
+
+        
+    
+            geo_json_a068709de43ef4f0cbf2bd3d0233ada8.addTo(map_cf497b41e3171f44ccefbf16bdcb9976);
+        
+    
+            var layer_control_bc889f8a335e9f20adb577f6f6157840_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_7ab62e10b63f38592af0501683f43473,
+                },
+                overlays :  {
+                    "macro_element_a068709de43ef4f0cbf2bd3d0233ada8" : geo_json_a068709de43ef4f0cbf2bd3d0233ada8,
+                },
+            };
+            let layer_control_bc889f8a335e9f20adb577f6f6157840 = L.control.layers(
+                layer_control_bc889f8a335e9f20adb577f6f6157840_layers.base_layers,
+                layer_control_bc889f8a335e9f20adb577f6f6157840_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_cf497b41e3171f44ccefbf16bdcb9976);
+
+        
+</script>
+</html>

@@ -1,0 +1,15 @@
+Get_Data/data/Europe_RP500_filled_depth.tif
+# Local-only: secrets, environments, caches, very large data
+.cdsapirc
+Get_Data/Api_keys/
+.venv/
+.bin/
+__pycache__/
+*.pyc
+*.pkl
+*.grib
+Get_Data/data/CLC2018.tif
+*.tif
+soil_cache/
+cache/
+Get_Data/FlowAccumulationFolder/
